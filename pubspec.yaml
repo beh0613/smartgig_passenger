@@ -1,0 +1,43 @@
+name: smartgig_passenger
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.12.0
+  shared_preferences: ^2.5.4
+  flutter_staggered_animations: ^1.1.1
+
+  http: ^1.2.1
+  google_maps_flutter: ^2.10.0
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+  flutter_polyline_points: ^2.1.0
+  flutter_typeahead: ^5.2.0
+  intl: ^0.19.0
+  lottie: ^3.1.2
+
+    # Use this instead of google_place
+  google_places_flutter: ^2.0.5
+
+# ----------------------------------------
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.jpg
+    - assets/calendar.gif
